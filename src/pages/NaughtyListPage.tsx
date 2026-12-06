@@ -47,7 +47,7 @@ export function NaughtyListPage() {
           homeHref={links.home}
           items={[
             { href: '#search', label: 'Search' },
-            { href: '#why', label: 'Why a Naughty List?' },
+            { href: '#why', label: 'Why the Naughty List?' },
             { href: '#producers', label: 'For producers' },
             { href: '#legal', label: 'Legal' },
             { href: links.disclosedAlternatives, label: 'Disclosed Alternatives' },
@@ -81,15 +81,11 @@ export function NaughtyListPage() {
         <section id="why" className="band-naughty">
           <div className="wrap split">
             <div className="split-copy">
-              <p className="eyebrow eyebrow-danger">Why a Naughty List?</p>
-              <h2 className="display">“Do it now, or you’re going on my naughty list.”</h2>
+              <p className="eyebrow eyebrow-danger">Why the Naughty List?</p>
+              <h2 className="display">Are they on the naughty list?</h2>
               <p className="naughty-text">
-                Every parent knows the line. It’s said with a smile, but it means
-                something: there’s a simple thing you should have done, and there will be
-                consequences if you don’t.
-              </p>
-              <p className="naughty-text">
-                It’s 2026. The methods for measuring a product’s carbon footprint have
+                Because it’s 2026 and Mother Nature is losing patience with us. The
+                methods for measuring a product’s carbon footprint have
                 existed for years, and since May 2025 the global barcode system, GS1, has
                 had a standard field to publish it. In our view, leaving that field blank
                 is no longer a technical problem. It’s a choice, and shoppers can see it.
