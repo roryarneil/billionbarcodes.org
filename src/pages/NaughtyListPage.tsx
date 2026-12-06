@@ -84,17 +84,18 @@ export function NaughtyListPage() {
               <p className="eyebrow eyebrow-danger">Why the Naughty List?</p>
               <h2 className="display">Is it on the naughty list?</h2>
               <p className="naughty-text">
-                Because many products are made with plastic and/or the packaging is
-                plastic.
+                Because so many products are made from plastic, or wrapped in it, and
+                plastic has a climate cost: it’s made from fossil fuels, and producing it
+                releases greenhouse gases.
               </p>
               <p className="naughty-text">
-                If we are going to get rid of plastic, we need to start reducing it. You
-                can’t manage what you can’t measure so we’d better start measuring it. The
-                methods for measuring a product’s product carbon footprint (PCF) have
-                existed for years, and since May 2025 the global barcode system, GS1, has
-                had a standard field to publish it. In our view, leaving that field blank
-                is no longer a technical problem. It’s a choice, and shoppers see it and
-                make their own choices.
+                If we’re going to cut plastic and the emissions that come with it, we need
+                to see them. You can’t manage what you can’t measure. The methods for
+                measuring a product’s carbon footprint (PCF), which can include its
+                packaging, have existed for years, and since May 2025 the global barcode
+                system, GS1, has had a standard field to publish it. In our view, leaving
+                that field blank is no longer a technical problem. It’s a choice, and
+                shoppers can see it and make their own.
               </p>
             </div>
             <div className="split-cards">
