@@ -82,13 +82,19 @@ export function NaughtyListPage() {
           <div className="wrap split">
             <div className="split-copy">
               <p className="eyebrow eyebrow-danger">Why the Naughty List?</p>
-              <h2 className="display">Are they on the naughty list?</h2>
+              <h2 className="display">Is it on the naughty list?</h2>
               <p className="naughty-text">
-                Because it’s 2026 and Mother Nature is losing patience with us. The
-                methods for measuring a product’s carbon footprint have
+                Because many products are made with plastic and/or the packaging is
+                plastic.
+              </p>
+              <p className="naughty-text">
+                If we are going to get rid of plastic, we need to start reducing it. You
+                can’t manage what you can’t measure so we’d better start measuring it. The
+                methods for measuring a product’s product carbon footprint (PCF) have
                 existed for years, and since May 2025 the global barcode system, GS1, has
                 had a standard field to publish it. In our view, leaving that field blank
-                is no longer a technical problem. It’s a choice, and shoppers can see it.
+                is no longer a technical problem. It’s a choice, and shoppers see it and
+                make their own choices.
               </p>
             </div>
             <div className="split-cards">
