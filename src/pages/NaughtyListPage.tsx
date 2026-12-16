@@ -14,7 +14,7 @@ const reasons = [
   },
   {
     title: 'A market mechanism',
-    body: 'When regulation keeps getting pulled back, shoppers can still hold powerful brands to account, one scan at a time.',
+    body: 'When regulation keeps getting pulled back, shoppers can still hold powerful brands to account.',
   },
 ]
 
@@ -82,13 +82,20 @@ export function NaughtyListPage() {
           <div className="wrap split">
             <div className="split-copy">
               <p className="eyebrow eyebrow-danger">Why the Naughty List?</p>
-              <h2 className="display">Are they on the naughty list?</h2>
+              <h2 className="display">Is it on the naughty list?</h2>
               <p className="naughty-text">
-                Because it’s 2026 and Mother Nature is losing patience with us. The
-                methods for measuring a product’s carbon footprint have
-                existed for years, and since May 2025 the global barcode system, GS1, has
-                had a standard field to publish it. In our view, leaving that field blank
-                is no longer a technical problem. It’s a choice, and shoppers can see it.
+                Because so many products are made from plastic, or wrapped in it, and
+                plastic has a climate cost: it’s made from fossil fuels, and producing it
+                releases greenhouse gases.
+              </p>
+              <p className="naughty-text">
+                If we’re going to cut plastic and the emissions that come with it, we need
+                to see them. You can’t manage what you can’t measure. The methods for
+                measuring a product’s carbon footprint (PCF), which can include its
+                packaging, have existed for years, and since May 2025 the global barcode
+                system, GS1, has had a standard field to publish it. In our view, leaving
+                that field blank is no longer a technical problem. It’s a choice, and
+                shoppers can see it and make their own.
               </p>
             </div>
             <div className="split-cards">
@@ -99,11 +106,9 @@ export function NaughtyListPage() {
               <article className="white-card">
                 <strong>Transparency over opacity</strong>
                 <p>
-                  You can’t manage what you can’t see. Read the thesis behind it at{' '}
-                  <a className="inline-red" href={links.obaac}>
-                    OBaaC.org
-                  </a>
-                  .
+                  Some producers of everyday products take all the benefit of barcodes
+                  and globalisation, but haven’t yet published their products’ carbon
+                  footprints. That ends today, one scan at a time.
                 </p>
               </article>
               <article className="white-card">
