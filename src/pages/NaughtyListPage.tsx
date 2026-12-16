@@ -14,7 +14,7 @@ const reasons = [
   },
   {
     title: 'A market mechanism',
-    body: 'When regulation keeps getting pulled back, shoppers can still hold powerful brands to account, one scan at a time.',
+    body: 'When regulation keeps getting pulled back, shoppers can still hold powerful brands to account.',
   },
 ]
 
@@ -108,7 +108,7 @@ export function NaughtyListPage() {
                 <p>
                   Some producers of everyday products take all the benefit of barcodes
                   and globalisation, but haven’t yet published their products’ carbon
-                  footprints. That ends today.
+                  footprints. That ends today, one scan at a time.
                 </p>
               </article>
               <article className="white-card">
