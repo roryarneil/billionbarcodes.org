@@ -106,9 +106,9 @@ export function NaughtyListPage() {
               <article className="white-card">
                 <strong>Transparency over opacity</strong>
                 <p>
-                  Some producers take all the benefit of barcodes, FMCG and globalisation,
-                  but lack the accountability to publish their product’s carbon footprint.
-                  That ends today.
+                  Some producers of everyday products take all the benefit of barcodes
+                  and globalisation, but haven’t yet published their products’ carbon
+                  footprints. That ends today.
                 </p>
               </article>
               <article className="white-card">
