@@ -106,11 +106,9 @@ export function NaughtyListPage() {
               <article className="white-card">
                 <strong>Transparency over opacity</strong>
                 <p>
-                  You can’t manage what you can’t see. Read the thesis behind it at{' '}
-                  <a className="inline-red" href={links.obaac}>
-                    OBaaC.org
-                  </a>
-                  .
+                  Some producers take all the benefit of barcodes, FMCG and globalisation,
+                  but lack the accountability to publish their product’s carbon footprint.
+                  That ends today.
                 </p>
               </article>
               <article className="white-card">
