@@ -1,7 +1,7 @@
 export const links = {
-  home: 'https://billionbarcodes.org',
-  naughtyList: 'https://naughtylist.billionbarcodes.org',
-  disclosedAlternatives: 'https://disclosed-alternatives.billionbarcodes.org',
+  home: 'https://www.billionbarcodes.org',
+  naughtyList: 'https://www.billionbarcodes.org/naughtylist',
+  disclosedAlternatives: 'https://www.billionbarcodes.org/disclosed-alternatives',
   originator: 'https://originator.billionbarcodes.org',
   humanChain: 'https://humanchain.com',
   climateSaversApp: 'https://app.climatesavers.io',
