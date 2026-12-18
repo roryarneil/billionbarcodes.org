@@ -1,67 +1,32 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "routes": [
+  "trailingSlash": false,
+  "redirects": [
     {
-      "src": "^/$",
-      "has": [
-        {
-          "type": "host",
-          "value": "naughtylist.billionbarcodes.org"
-        }
-      ],
-      "dest": "/naughty-list/index.html"
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "naughtylist.billionbarcodes.org" }],
+      "destination": "https://www.billionbarcodes.org/naughtylist",
+      "statusCode": 301
     },
     {
-      "src": "^/$",
-      "has": [
-        {
-          "type": "host",
-          "value": "disclosed-alternatives.billionbarcodes.org"
-        }
-      ],
-      "dest": "/disclosed-alternatives/index.html"
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "disclosed-alternatives.billionbarcodes.org" }],
+      "destination": "https://www.billionbarcodes.org/disclosed-alternatives",
+      "statusCode": 301
     },
     {
-      "src": "^/$",
-      "has": [
-        {
-          "type": "host",
-          "value": "originator.billionbarcodes.org"
-        }
-      ],
-      "dest": "/originator/index.html"
+      "source": "/naughty-list",
+      "destination": "/naughtylist",
+      "statusCode": 301
     }
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|fonts/)[^.]*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "naughtylist.billionbarcodes.org"
-        }
-      ],
-      "destination": "/naughty-list/index.html"
-    },
-    {
-      "source": "/((?!assets/|fonts/)[^.]*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "disclosed-alternatives.billionbarcodes.org"
-        }
-      ],
-      "destination": "/disclosed-alternatives/index.html"
-    },
-    {
       "source": "/((?!assets/|fonts/|originator/)[^.]*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "originator.billionbarcodes.org"
-        }
-      ],
+      "has": [{ "type": "host", "value": "originator.billionbarcodes.org" }],
       "destination": "/originator/index.html"
-    }
+    },
+    { "source": "/naughtylist", "destination": "/naughtylist/index.html" },
+    { "source": "/disclosed-alternatives", "destination": "/disclosed-alternatives/index.html" }
   ]
 }

@@ -1,20 +1,22 @@
 # billionbarcodes.org
 
-Vite + React + TypeScript, deployed on Vercel. One build serves four sites:
+Vite + React + TypeScript, deployed on Vercel. One build serves four pages:
 
 | Site | Source | Built to |
 | --- | --- | --- |
-| billionbarcodes.org | `index.html`, `src/App.tsx` | `dist/index.html` |
-| naughtylist.billionbarcodes.org | `naughty-list/index.html`, `src/pages/NaughtyListPage.tsx` | `dist/naughty-list/` |
-| disclosed-alternatives.billionbarcodes.org | `disclosed-alternatives/index.html`, `src/pages/DisclosedAlternativesPage.tsx` | `dist/disclosed-alternatives/` |
+| www.billionbarcodes.org | `index.html`, `src/App.tsx` | `dist/index.html` |
+| www.billionbarcodes.org/naughtylist | `naughtylist/index.html`, `src/pages/NaughtyListPage.tsx` | `dist/naughtylist/` |
+| www.billionbarcodes.org/disclosed-alternatives | `disclosed-alternatives/index.html`, `src/pages/DisclosedAlternativesPage.tsx` | `dist/disclosed-alternatives/` |
 | originator.billionbarcodes.org | `originator/index.html`, `src/pages/OriginatorPage.tsx` | `dist/originator/` |
 
-`vercel.json` routes each subdomain to its page by host name. Add all three subdomains to
-this Vercel project (Settings → Domains) and point their DNS at Vercel.
+`vercel.json` rewrites `/naughtylist` and `/disclosed-alternatives` to their pages and routes the
+originator subdomain to its page by host name. The old `naughtylist.` and `disclosed-alternatives.`
+subdomains 301-redirect to the new paths, so keep both on this Vercel project (Settings → Domains)
+with their DNS pointing at Vercel. `public/sitemap.xml` lists the indexable pages.
 
 ```bash
 npm install
-npm run dev     # http://localhost:5173, /naughty-list/, /disclosed-alternatives/ and /originator/
+npm run dev     # http://localhost:5173, /naughtylist/, /disclosed-alternatives/ and /originator/
 npm run build   # typecheck + production build
 ```
 
